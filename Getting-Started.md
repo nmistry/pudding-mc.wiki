@@ -11,7 +11,7 @@ Before you can get started you need to find a unique and super interesting name.
 <https://www.minecraft.net/en-us/download>
 
 ### Windows
-Windows  Direct Download Link: <https://launcher.mojang.com/download/MinecraftInstaller.msi>
+Windows Direct Download Link: <https://launcher.mojang.com/download/MinecraftInstaller.msi>
 
 ### MacOS
 MacOS Direct Download Link: <https://launcher.mojang.com/download/Minecraft.dmg>
