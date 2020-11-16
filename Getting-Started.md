@@ -21,11 +21,12 @@ MacOS Direct Download Link: <https://launcher.mojang.com/download/Minecraft.dmg>
 2. Click on (+) New
 3. Enter the name: Pudding Version
 4. Under Version, Select the version that matches the current server version at the top of this document.  
- At the time of this draft it was “Release 1.16.2”
+ At the time of this draft it was “Release 1.16.3”
 5. Optional - Adjust Java Memory
 ```Click on “More Options”
     In the JVM Arguments field, modify the entry -Xmx2G 
-    Systems with 4GB of ram, leave this unchanged.
+    Systems with 
+4GB of ram, leave this unchanged.
     Systems with 8GB of ram use -Xmx4G or -Xmx6G
     Systems with 16GB or more use -Xmx8G
 ```
@@ -41,6 +42,15 @@ Server Name:  Pudding
 Server Address: pudding.mc.mistry.io
 ```
 6. Click **Done**
+
+## Join the Server
+
+Play Multiplayer screen:
+1. Click on the entry for Pudding that you just created
+2. Click on **Join Server** at the bottom of the window.
+
+
+
 
 
 
