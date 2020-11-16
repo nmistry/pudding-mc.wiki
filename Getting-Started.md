@@ -6,6 +6,7 @@ Before you can get started you need to find a unique and super interesting name.
 ## Purchase Minecraft Java Edition & Setup Your Account
 <https://www.minecraft.net/en-us/store/minecraft-java-edition>
 
+If you are signing up a child that is under 13, please read Minecraft's policy on parental consent prior to signing up:  <https://help.minecraft.net/hc/en-us/articles/360034753912-Mojang-account-users-under-13>.   
 
 ## Install Minecraft: Java Edition
 <https://www.minecraft.net/en-us/download>
